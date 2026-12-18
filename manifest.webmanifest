@@ -1,0 +1,25 @@
+{
+  "name": "Klopf den Kopf!",
+  "short_name": "Klopf den Kopf",
+  "description": "Touch-Spiel mit drei Modi und lokalem Ranking",
+  "lang": "de-CH",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#103f35",
+  "theme_color": "#103f35",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
